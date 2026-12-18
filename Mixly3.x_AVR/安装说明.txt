@@ -1,0 +1,17 @@
+SYN6288 / LU6288 语音库 —— Mixly 3.x（Arduino AVR 版）
+适用：Arduino Uno / Nano / Mega / Leonardo 等在 Mixly 里属于 arduino_avr 的板卡
+================================================================
+
+安装位置（把整个 Syn6288 文件夹放进去）：
+  ...\Mixly3.0\resources\app\src\boards\default\arduino_avr\libraries\ThirdParty\Syn6288\
+
+放好后完全退出 Mixly 再打开，左侧出现「语音合成模块」。
+不需要联网下载，也不要走「导入库」。
+
+本版特点：
+  · 全部积木中文，框里直接打汉字，自动转 GBK
+  · 发送用 <G>+GBK 文本指令，bit-bang 模拟串口，不依赖 SoftwareSerial
+  · 播报积木左边可接「合并文本」，中文 + 变量拼一句
+  · 多句连播自动排队，不会互相打断
+
+接线：模块 RX -> 初始化里选的「模块接收脚」（默认 D4），GND 共地，5V 供电，喇叭接 SP+/SP-
