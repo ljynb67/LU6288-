@@ -18,3 +18,9 @@ VCC 接 5V，GND 必须共地，模块 RX 接所选接收脚（默认 D4 / GPIO4
 
 ## 限制
 变量内只能放数字或英文；单句建议不超过 90 个汉字；只发送不接收。安装方法与常见问题见各目录说明文件。
+
+## 仓库文件说明
+- `Mixly3.x_AVR/`：积木定义 `block/Syn6288.js`、代码生成器 `generator/Syn6288.js`、入口 `index.xml`、安装说明与使用说明。
+- `Mixly3.x_ESP32/`：积木定义（GPIO 引脚版）、代码生成器（与 AVR 版一致）、入口 `index.xml`、安装说明与使用说明。
+- `Mixly1.1.5/`：积木定义 `blockly/blocks/arduino/Syn6288.js`、安装说明。
+- 各包内自动生成的 GBK 汉字码表（`Syn6288-gbk.js` 及生成器内嵌码表）与 Mixly 自带整文件（`zh-hans.js`、`index.html`、`code.js`）随原始安装压缩包提供，完整可安装包以压缩包为准。
