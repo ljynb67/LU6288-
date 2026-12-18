@@ -1,0 +1,51 @@
+<script type="text/javascript" src="./block/Syn6288-gbk.js"></script>
+<script type="text/javascript" src="./block/Syn6288.js"></script>
+<script type="text/javascript" src="./generator/Syn6288.js"></script>
+
+<category id="syn6288" name="语音合成模块" colour="#0F9D58">
+
+    <!-- 初始化语音合成模块 -->
+    <block type="syn6288_init"></block>
+
+    <!-- 播报：直接输入想说的话，中文自动转 GBK -->
+    <block type="syn6288_say_text">
+        <field name="TEXT">你好，欢迎光临</field>
+    </block>
+
+    <!-- 播报固定中文句子（下拉选择） -->
+    <block type="syn6288_say_cn"></block>
+
+    <!-- 播报自定义中文，填 GBK 十六进制 -->
+    <block type="syn6288_speak_hex">
+        <value name="TEXT">
+            <shadow type="text">
+                <field name="TEXT">C4E3BAC3</field>
+            </shadow>
+        </value>
+    </block>
+
+    <!-- 播报英文、数字、符号 -->
+    <block type="syn6288_speak_ascii">
+        <value name="TEXT">
+            <shadow type="text">
+                <field name="TEXT">Hello</field>
+            </shadow>
+        </value>
+    </block>
+
+    <!-- 播报数字变量 -->
+    <block type="syn6288_speak_num">
+        <value name="NUM">
+            <shadow type="math_number">
+                <field name="NUM">25</field>
+            </shadow>
+        </value>
+    </block>
+
+    <!-- 停止播报 -->
+    <block type="syn6288_stop"></block>
+
+    <!-- 是否正在播报 -->
+    <block type="syn6288_busy"></block>
+
+</category>
